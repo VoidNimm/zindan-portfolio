@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zindan — Junior Website Developer</title>
+  <meta name="description" content="Portofolio Zindan, Junior Website Developer yang membangun antarmuka web modern, cepat, dan bernuansa alami dengan HTML & CSS bersih.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 1. FLOATING HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#beranda" class="brand-logo" aria-label="Beranda Zindan">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <span>ZINDAN</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="nav-pill" aria-label="Navigasi Utama">
+          <a href="#proyek">Proyek</a>
+          <a href="#keahlian">Keahlian</a>
+          <a href="#layanan">Layanan</a>
+          <a href="#tentang">Tentang</a>
+          <a href="#catatan">Catatan</a>
+        </nav>
+
+        <div class="lang-pill" aria-label="Bahasa">
+          <span class="lang-active">ID</span>
+          <span class="lang-alt">EN</span>
+        </div>
+
+        <a href="https://github.com/zindan-dev" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="Profil GitHub Zindan" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+          </svg>
+        </a>
+
+        <a href="mailto:halo@zindan.dev" class="btn-icon" aria-label="Kirim Email ke Zindan" title="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="3"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. FULL-VIEWPORT HERO -->
+    <section id="beranda" class="hero">
+      <img src="assets/hero-bg.jpg" alt="Suasana taman hijau pagi hari dengan cahaya matahari lembut" class="hero-bg">
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-left">
+          <div class="hero-role">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Zindan — Junior Website Developer</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="serif-alt">Kode yang</span>
+            <span>tumbuh alami.</span>
+          </h1>
+
+          <div class="hero-cta-group">
+            <a href="#proyek" class="btn-pill btn-lg btn-glass-dark">Lihat Proyek</a>
+            <a href="#kontak" class="btn-pill btn-lg btn-green">Hubungi Zindan</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="promo-marquee-card">
+            <div class="promo-marquee-viewport" aria-label="Status ketersediaan kerja">
+              <div class="promo-marquee-track">
+                <span>Siap bergabung untuk magang, freelance, &amp; kolaborasi proyek web 2027</span>
+                <span>•</span>
+                <span>Fokus pada HTML5, CSS3, Responsive UI &amp; performa cepat</span>
+                <span>•</span>
+                <span>Siap bergabung untuk magang, freelance, &amp; kolaborasi proyek web 2027</span>
+                <span>•</span>
+                <span>Fokus pada HTML5, CSS3, Responsive UI &amp; performa cepat</span>
+                <span>•</span>
+              </div>
+            </div>
+            <span class="badge-yellow">OPEN TO WORK</span>
+          </div>
+
+          <a href="#layanan" class="mini-collab-card">
+            <div class="mini-collab-info">
+              <p>Butuh landing page simpel, rapi, dan cepat dimuat untuk bisnis Anda?</p>
+              <div class="mini-collab-brand">
+                <span class="mini-badge-z" aria-hidden="true">Z</span>
+                <span>Lihat paket kolaborasi →</span>
+              </div>
+            </div>
+            <div class="mini-collab-thumb">
+              <img src="assets/zindan-mini.jpg" alt="Daun botani segar di sudut meja kayu minimalis">
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. DARK BAND: MULTI-ROW PILL MARQUEE + INTERACTIVE SKILLS -->
+    <div class="dark-band">
+      <div class="marquee-stack" aria-label="Teknologi dan nilai kerja Zindan">
+        <!-- Row 1 (Left) -->
+        <div class="pill-marquee-row dir-left">
+          <div class="pill-marquee-track">
+            <span class="m-pill is-white">HTML5 Semantik</span>
+            <span class="m-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </span>
+            <span class="m-pill is-green">CSS Modern</span>
+            <span class="m-pill is-pine">Responsive UI</span>
+            <span class="m-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </span>
+            <span class="m-pill is-sky">Clean Code</span>
+            <span class="m-pill is-yellow">Mobile-First</span>
+            <!-- Duplicate for seamless loop -->
+            <span class="m-pill is-white">HTML5 Semantik</span>
+            <span class="m-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </span>
+            <span class="m-pill is-green">CSS Modern</span>
+            <span class="m-pill is-pine">Responsive UI</span>
+            <span class="m-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </span>
+            <span class="m-pill is-sky">Clean Code</span>
+            <span class="m-pill is-yellow">Mobile-First</span>
+          </div>
+        </div>
+
+        <!-- Row 2 (Right) -->
+        <div class="pill-marquee-row dir-right">
+          <div class="pill-marquee-track">
+            <span class="m-pill is-pine">Flexbox &amp; Grid</span>
+            <span class="m-pill is-yellow">Animasi CSS</span>
+            <span class="m-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            </span>
+            <span class="m-pill is-white">Aksesibilitas</span>
+            <span class="m-pill is-green">Git &amp; GitHub</span>
+            <span class="m-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8Z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2Z"/></svg>
+            </span>
+            <span class="m-pill is-sky">Desain Organik</span>
+            <!-- Duplicate -->
+            <span class="m-pill is-pine">Flexbox &amp; Grid</span>
+            <span class="m-pill is-yellow">Animasi CSS</span>
+            <span class="m-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            </span>
+            <span class="m-pill is-white">Aksesibilitas</span>
+            <span class="m-pill is-green">Git &amp; GitHub</span>
+            <span class="m-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8Z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2Z"/></svg>
+            </span>
+            <span class="m-pill is-sky">Desain Organik</span>
+          </div>
+        </div>
+
+        <!-- Row 3 (Left, offset) -->
+        <div class="pill-marquee-row dir-left delay-mid">
+          <div class="pill-marquee-track">
+            <span class="m-pill is-sky">UI Slicing</span>
+            <span class="m-pill is-white">Performa Ringan</span>
+            <span class="m-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+            </span>
+            <span class="m-pill is-green">Bento Layout</span>
+            <span class="m-pill is-yellow">Figma ke Kode</span>
+            <span class="m-pill is-pine">SEO Dasar</span>
+            <!-- Duplicate -->
+            <span class="m-pill is-sky">UI Slicing</span>
+            <span class="m-pill is-white">Performa Ringan</span>
+            <span class="m-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+            </span>
+            <span class="m-pill is-green">Bento Layout</span>
+            <span class="m-pill is-yellow">Figma ke Kode</span>
+            <span class="m-pill is-pine">SEO Dasar</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. INTERACTIVE SKILLS & SERVICES -->
+      <section id="keahlian" class="services-section">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-header-copy">
+              <span class="eyebrow">Keahlian &amp; Layanan</span>
+              <p class="section-lead">Dari halaman profil sederhana hingga landing page interaktif yang ringan, saya merancang antarmuka web yang rapi dan nyaman dilihat di semua layar.</p>
+            </div>
+            <a href="#proyek" class="btn-pill btn-lg btn-glass-light">Semua Proyek</a>
+          </div>
+
+          <div class="services-list">
+            <div class="service-row" tabindex="0">
+              <h2 class="service-row-title">Frontend Dasar</h2>
+              <div class="service-pills">
+                <span class="service-pill">HTML5 Semantik</span>
+                <span class="service-pill">Struktur Aksesibel</span>
+                <span class="service-pill">SEO On-Page Dasar</span>
+              </div>
+            </div>
+
+            <div class="service-row" tabindex="0">
+              <h2 class="service-row-title">Styling &amp; Animasi</h2>
+              <div class="service-pills">
+                <span class="service-pill">CSS3 Modern</span>
+                <span class="service-pill">Flexbox &amp; Grid</span>
+                <span class="service-pill">Animasi Keyframes</span>
+                <span class="service-pill">Tipografi Fluida</span>
+              </div>
+            </div>
+
+            <div class="service-row" tabindex="0">
+              <h2 class="service-row-title">Pembuatan Website</h2>
+              <div class="service-pills">
+                <span class="service-pill">Landing Page</span>
+                <span class="service-pill">Portofolio Personal</span>
+                <span class="service-pill">Company Profile</span>
+              </div>
+            </div>
+
+            <div class="service-row" tabindex="0">
+              <h2 class="service-row-title">Workflow &amp; Optimasi</h2>
+              <div class="service-pills">
+                <span class="service-pill">Mobile-First</span>
+                <span class="service-pill">Slicing Figma</span>
+                <span class="service-pill">Git &amp; GitHub</span>
+                <span class="service-pill">Optimasi Aset</span>
+                <span class="service-pill">Deploy Static Web</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 5. BRAND STATEMENT (Green Section with Floating Botanical SVGs) -->
+    <section id="tentang" class="statement-section">
+      <!-- Floating Botanical SVGs -->
+      <svg class="botanical-float b-dec-1" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <path d="M60 110 C60 72 60 40 60 16"/>
+        <path d="M60 66 C34 62 20 42 18 22 C40 24 56 38 60 66Z"/>
+        <path d="M60 52 C86 48 100 28 102 8 C80 10 64 24 60 52Z"/>
+        <path d="M60 88 C38 86 24 72 22 54 C42 56 56 68 60 88Z"/>
+      </svg>
+
+      <svg class="botanical-float b-dec-2" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true">
+        <path d="M50 8 C54 32 68 46 92 50 C68 54 54 68 50 92 C46 68 32 54 8 50 C32 46 46 32 50 8Z"/>
+      </svg>
+
+      <svg class="botanical-float b-dec-3" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+        <circle cx="60" cy="60" r="10" fill="currentColor"/>
+        <line x1="60" y1="14" x2="60" y2="42"/>
+        <line x1="60" y1="78" x2="60" y2="106"/>
+        <line x1="14" y1="60" x2="42" y2="60"/>
+        <line x1="78" y1="60" x2="106" y2="60"/>
+        <line x1="27" y1="27" x2="46" y2="46"/>
+        <line x1="74" y1="74" x2="93" y2="93"/>
+        <line x1="93" y1="27" x2="74" y2="46"/>
+        <line x1="46" y1="74" x2="27" y2="93"/>
+      </svg>
+
+      <svg class="botanical-float b-dec-4" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <path d="M18 82 C20 42 46 18 84 18 C82 58 58 82 18 82Z"/>
+        <path d="M18 82 L68 32"/>
+      </svg>
+
+      <svg class="botanical-float b-dec-5" viewBox="0 0 80 80" fill="currentColor" aria-hidden="true">
+        <circle cx="40" cy="18" r="10"/>
+        <circle cx="62" cy="40" r="10"/>
+        <circle cx="40" cy="62" r="10"/>
+        <circle cx="18" cy="40" r="10"/>
+      </svg>
+
+      <div class="container statement-grid">
+        <h2 class="statement-headline">
+          <span>Membangun</span>
+          <span class="serif-alt">web yang</span>
+          <span>bernapas.</span>
+        </h2>
+
+        <div class="statement-body">
+          <p>Halo, saya <strong>Zindan</strong> — seorang Junior Website Developer yang percaya bahwa halaman web yang baik terasa seperti taman yang dirawat: bersih, terstruktur, cepat diakses, dan menyenangkan untuk dijelajahi.</p>
+          <p>Saat ini saya fokus mendalami HTML5 semantik, CSS3 modern, layout responsif, dan mikro-animasi ringan tanpa dependensi berat.</p>
+          <a href="#pengalaman" class="btn-pill btn-lg btn-glass-light">Kenali Perjalanan Saya</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. COLLABORATION PACKAGES (Warm Cream Section) -->
+    <section id="layanan" class="packages-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="eyebrow">Paket Kolaborasi</span>
+            <p class="section-lead">Pilihan bentuk kerja sama yang jelas dan transparan untuk proyek web pertama Anda maupun kebutuhan tim.</p>
+          </div>
+          <a href="#kontak" class="btn-pill btn-lg btn-dark">Diskusi Proyek</a>
+        </div>
+
+        <div class="packages-grid">
+          <!-- Card 1 -->
+          <article class="package-card">
+            <div class="package-top">
+              <div class="package-title-row">
+                <h3 class="package-title">Landing Page</h3>
+              </div>
+              <p class="package-sub">Cocok untuk UMKM, produk lokal, atau kampanye satu halaman yang fokus konversi.</p>
+              <span class="package-checklist-label">Yang termasuk</span>
+              <ul class="package-list">
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>Desain responsif HP &amp; Desktop</span>
+                </li>
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>HTML5 &amp; CSS3 bersih tanpa bloat</span>
+                </li>
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>Animasi hover &amp; transisi halus</span>
+                </li>
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>Struktur SEO dasar &amp; meta tag</span>
+                </li>
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>2× revisi minor</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="package-inset">
+              <div class="package-price-meta">
+                <span class="package-price-label">Estimasi pengerjaan</span>
+                <span class="package-price-big">3–5 hari</span>
+                <span class="package-price-unit">Siap publish ke GitHub Pages / Netlify</span>
+              </div>
+              <a href="mailto:halo@zindan.dev?subject=Diskusi%20Landing%20Page" class="btn-pill btn-md btn-glass-dark">Tanya Estimasi</a>
+            </div>
+          </article>
+
+          <!-- Card 2 (Favorit) -->
+          <article class="package-card">
+            <div class="package-top">
+              <div class="package-title-row">
+                <h3 class="package-title">Website Portofolio</h3>
+                <span class="badge-yellow">Favorit</span>
+              </div>
+              <p class="package-sub">Untuk kreator, mahasiswa, dan freelancer yang ingin tampil menonjol secara personal.</p>
+              <span class="package-checklist-label">Yang termasuk</span>
+              <ul class="package-list">
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>Layout editorial &amp; bento grid</span>
+                </li>
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>Tipografi &amp; palet warna kustom</span>
+                </li>
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>Seksi karya, profil, &amp; kontak</span>
+                </li>
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>Optimasi gambar agar ringan</span>
+                </li>
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>Panduan edit konten mandiri</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="package-inset">
+              <div class="package-price-meta">
+                <span class="package-price-label">Estimasi pengerjaan</span>
+                <span class="package-price-big">4–7 hari</span>
+                <span class="package-price-unit">Termasuk bantuan deploy online</span>
+              </div>
+              <a href="mailto:halo@zindan.dev?subject=Diskusi%20Website%20Portofolio" class="btn-pill btn-md btn-glass-dark">Pilih Paket Ini</a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="package-card">
+            <div class="package-top">
+              <div class="package-title-row">
+                <h3 class="package-title">Kolaborasi / Magang</h3>
+              </div>
+              <p class="package-sub">Siap membantu tim atau agensi dalam slicing desain Figma menjadi kode yang rapi.</p>
+              <span class="package-checklist-label">Yang termasuk</span>
+              <ul class="package-list">
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>Slicing Figma ke HTML &amp; CSS</span>
+                </li>
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>Komunikasi rutin &amp; terstruktur</span>
+                </li>
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>Workflow Git &amp; pull request</span>
+                </li>
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>Pengecekan lintas ukuran layar</span>
+                </li>
+                <li>
+                  <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span>Siap belajar stack tim Anda</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="package-inset">
+              <div class="package-price-meta">
+                <span class="package-price-label">Ketersediaan</span>
+                <span class="package-price-big">Fleksibel</span>
+                <span class="package-price-unit">Remote / Hybrid • Full-time atau Part-time</span>
+              </div>
+              <a href="mailto:halo@zindan.dev?subject=Tawaran%20Kolaborasi%20atau%20Magang" class="btn-pill btn-md btn-glass-dark">Ajak Berkolaborasi</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. STAGGERED BENTO PROJECT SHOWCASE -->
+    <section id="proyek" class="projects-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="eyebrow">Proyek Pilihan</span>
+            <p class="section-lead">Kumpulan karya latihan dan eksplorasi desain bernuansa alam yang dibangun dengan perhatian pada detail visual dan kecepatan.</p>
+          </div>
+          <a href="https://github.com/zindan-dev" target="_blank" rel="noopener noreferrer" class="btn-pill btn-lg btn-green">Lihat di GitHub</a>
+        </div>
+
+        <div class="bento-masonry">
+          <!-- Column 1: Portrait, Square, Portrait -->
+          <div class="bento-col">
+            <article class="project-card is-portrait bg-yellow">
+              <img src="assets/proj-1.jpg" alt="Terrarium kaca minimalis dengan tunas hijau di latar kuning" class="project-card-bg">
+              <div class="project-card-top">
+                <span class="badge-pill">Landing Page</span>
+              </div>
+              <div class="project-card-center">
+                <h3 class="project-card-title">Kebun Digital</h3>
+                <p class="project-card-desc">Halaman katalog tanaman hias rumahan dengan navigasi bersih dan fokus fotografi.</p>
+              </div>
+              <div class="project-card-bottom">
+                <span class="badge-pill">HTML5</span>
+                <span class="badge-pill">CSS Grid</span>
+                <span class="badge-pill">2026</span>
+              </div>
+            </article>
+
+            <article class="project-card is-square bg-dark">
+              <img src="assets/proj-4.jpg" alt="Arsitektur lengkung tanah liat minimalis di latar arang gelap" class="project-card-bg">
+              <div class="project-card-top">
+                <span class="badge-pill">Company Profile</span>
+              </div>
+              <div class="project-card-center">
+                <h3 class="project-card-title">Tanah Studio</h3>
+                <p class="project-card-desc">Website profil studio keramik &amp; kriya bernuansa earthy minimalis.</p>
+              </div>
+              <div class="project-card-bottom">
+                <span class="badge-pill">Editorial UI</span>
+                <span class="badge-pill">CSS3</span>
+              </div>
+            </article>
+
+            <article class="project-card is-portrait bg-green">
+              <img src="assets/proj-5.jpg" alt="Buku catatan linen terbuka dengan daun pakis pres di latar hijau" class="project-card-bg">
+              <div class="project-card-top">
+                <span class="badge-pill">Digital Garden</span>
+              </div>
+              <div class="project-card-center">
+                <h3 class="project-card-title">Flora Notes</h3>
+                <p class="project-card-desc">Template blog catatan belajar dan esai ringan yang nyaman dibaca.</p>
+              </div>
+              <div class="project-card-bottom">
+                <span class="badge-pill">HTML5</span>
+                <span class="badge-pill">Tipografi</span>
+                <span class="badge-pill">A11y</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Column 2: Square, Portrait, Square -->
+          <div class="bento-col">
+            <article class="project-card is-square bg-pine">
+              <img src="assets/proj-2.jpg" alt="Es matcha latte di atas batu sungai dengan daun pakis di latar hijau pinus" class="project-card-bg">
+              <div class="project-card-top">
+                <span class="badge-pill">UMKM F&amp;B</span>
+              </div>
+              <div class="project-card-center">
+                <h3 class="project-card-title">Rimba Coffee</h3>
+                <p class="project-card-desc">Menu digital dan profil kedai kopi bernuansa hutan yang hangat.</p>
+              </div>
+              <div class="project-card-bottom">
+                <span class="badge-pill">Flexbox</span>
+                <span class="badge-pill">Mobile-First</span>
+              </div>
+            </article>
+
+            <article class="project-card is-portrait bg-sky">
+              <img src="assets/proj-3.jpg" alt="Kabut pagi di atas perbukitan hijau dengan langit biru lembut" class="project-card-bg">
+              <div class="project-card-top">
+                <span class="badge-pill">UI Concept</span>
+              </div>
+              <div class="project-card-center">
+                <h3 class="project-card-title">Embun Weather</h3>
+                <p class="project-card-desc">Konsep tampilan antarmuka prakiraan cuaca harian yang tenang dan informatif.</p>
+              </div>
+              <div class="project-card-bottom">
+                <span class="badge-pill">Bento Grid</span>
+                <span class="badge-pill">CSS Var</span>
+                <span class="badge-pill">2026</span>
+              </div>
+            </article>
+
+            <article class="project-card is-square bg-pine">
+              <img src="assets/proj-6.jpg" alt="Pemandangan pesisir hijau tropis bertemu air jernih" class="project-card-bg">
+              <div class="project-card-top">
+                <span class="badge-pill">Wisata Alam</span>
+              </div>
+              <div class="project-card-center">
+                <h3 class="project-card-title">Pantai Trip</h3>
+                <p class="project-card-desc">Landing page ekowisata lokal dengan galeri destinasi responsif.</p>
+              </div>
+              <div class="project-card-bottom">
+                <span class="badge-pill">HTML/CSS</span>
+                <span class="badge-pill">Animasi</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SPLIT SHOWCASE (Perjalanan Belajar) -->
+    <section id="pengalaman" class="split-section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="split-tile-photo">
+            <img src="assets/split-nature.jpg" alt="Hamparan padang rumput hijau dengan bayangan pohon pagi hari">
+            <div class="split-photo-copy">
+              <span>Lebih dari</span>
+              <span class="serif-alt">12+ proyek</span>
+              <span>latihan &amp; eksplorasi</span>
+            </div>
+          </div>
+
+          <div class="split-tile-taupe">
+            <p>Sebagai Junior Website Developer, saya menikmati proses menerjemahkan ide sederhana menjadi antarmuka yang rapi dan bermakna. Setiap proyek membantu saya mengasah ketelitian dalam spasi, tipografi, hierarki visual, dan kerapian struktur kode — selalu berpegang pada prinsip bahwa yang sederhana justru paling tahan lama.</p>
+            <div>
+              <a href="#kontak" class="btn-pill btn-lg btn-glass-dark">Mulai Percakapan</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CATATAN BELAJAR (3-Card Asymmetric Bento) -->
+    <section id="catatan" class="notes-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="eyebrow">Catatan Belajar</span>
+            <p class="section-lead">Ringkasan pendek seputar hal-hal yang saya pelajari saat membangun antarmuka dengan HTML &amp; CSS.</p>
+          </div>
+          <a href="#kontak" class="btn-pill btn-lg btn-green">Tanya Topik Ini</a>
+        </div>
+
+        <div class="notes-bento">
+          <!-- Featured Left Vertical Card -->
+          <article class="note-card is-featured">
+            <div class="note-thumb">
+              <img src="assets/blog-1.jpg" alt="Meja kerja kayu minimalis dengan laptop dan tanaman hias">
+            </div>
+            <div class="note-body">
+              <div>
+                <div class="note-meta-top">
+                  <span class="arrow-circle" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                  </span>
+                  <span class="note-date">14 Desember 2026</span>
+                </div>
+                <h3 class="note-title" style="margin-top: 14px;">Menyusun layout Bento Grid yang fleksibel tanpa framework</h3>
+                <p class="note-excerpt" style="margin-top: 10px;">Bagaimana memadukan CSS Grid dan aspect-ratio agar kartu proyek tetap seimbang dari layar lebar hingga ponsel.</p>
+              </div>
+              <div>
+                <span class="badge-pill">CSS Grid</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right Stack of 2 Horizontal Cards -->
+          <div class="notes-stack">
+            <article class="note-card is-extended">
+              <div class="note-thumb">
+                <img src="assets/blog-2.jpg" alt="Buku catatan linen dan cangkir kopi di meja batu taman">
+              </div>
+              <div class="note-body">
+                <div>
+                  <div class="note-meta-top">
+                    <span class="arrow-circle" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                    <span class="note-date">28 November 2026</span>
+                  </div>
+                  <h3 class="note-title" style="margin-top: 14px;">Memadukan font serif italic &amp; sans-serif agar tampilan terasa hangat</h3>
+                  <p class="note-excerpt" style="margin-top: 10px;">Trik sederhana mengatur kontras bobot dan line-height pada judul editorial.</p>
+                </div>
+                <div>
+                  <span class="badge-pill">Tipografi</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="note-card is-extended">
+              <div class="note-thumb">
+                <img src="assets/blog-3.jpg" alt="Tetesan embun pagi di atas daun hijau segar">
+              </div>
+              <div class="note-body">
+                <div>
+                  <div class="note-meta-top">
+                    <span class="arrow-circle" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                    <span class="note-date">09 November 2026</span>
+                  </div>
+                  <h3 class="note-title" style="margin-top: 14px;">Membuat animasi marquee &amp; hover mulus murni dengan CSS</h3>
+                  <p class="note-excerpt" style="margin-top: 10px;">Mengenal keyframes, mask-image, dan selector :has() untuk interaksi tanpa JavaScript.</p>
+                </div>
+                <div>
+                  <span class="badge-pill">Animasi CSS</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. ROUNDED DARK FOOTER -->
+  <footer id="kontak" class="site-footer">
+    <div class="container">
+      <a href="#beranda" class="footer-wordmark">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <span>ZINDAN</span>
+      </a>
+
+      <div class="footer-grid">
+        <div class="footer-left">
+          <h2 class="footer-tagline">
+            <span class="serif-alt">Mari tumbuhkan</span>
+            <span>ide web Anda.</span>
+          </h2>
+
+          <div class="footer-portrait-wrap">
+            <img src="assets/footer-portrait.jpg" alt="Potret Zindan, Junior Website Developer di taman hijau">
+          </div>
+
+          <p class="footer-copy">© 2026 Zindan — Junior Website Developer. Dibuat murni dengan HTML &amp; CSS.</p>
+        </div>
+
+        <div class="footer-right">
+          <div class="footer-nav-cols">
+            <ul class="footer-col-list">
+              <li><a href="#proyek">Proyek Pilihan</a></li>
+              <li><a href="#keahlian">Keahlian</a></li>
+              <li><a href="#layanan">Paket Kolaborasi</a></li>
+              <li><a href="#tentang">Tentang Zindan</a></li>
+            </ul>
+
+            <ul class="footer-col-list">
+              <li><a href="#pengalaman">Perjalanan Belajar</a></li>
+              <li><a href="#catatan">Catatan Belajar</a></li>
+              <li><a href="mailto:halo@zindan.dev">halo@zindan.dev</a></li>
+              <li><a href="#beranda">Kembali ke Atas ↑</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-bottom-meta">
+            <div class="footer-partner">
+              <div class="footer-partner-badge">
+                <span class="mini-badge-z" aria-hidden="true">Z</span>
+                <span>Zindan Dev Studio</span>
+              </div>
+              <div class="footer-lang" aria-label="Pilihan Bahasa">
+                <span class="active">ID</span>
+                <span>EN</span>
+              </div>
+              <a href="#beranda" class="footer-privacy">Portofolio Mandiri • Indonesia</a>
+            </div>
+
+            <ul class="footer-col-list">
+              <li><a href="https://github.com/zindan-dev" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+              <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+              <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
+              <li><a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble ↗</a></li>
+              <li><a href="mailto:halo@zindan.dev">Email Langsung ↗</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
